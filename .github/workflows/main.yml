@@ -26,7 +26,9 @@ jobs:
       
       - name: Run main.py
         env:
-          CHAOXING_USERNAME: ${{ secrets.CHAOXING_USERNAME }}
-          CHAOXING_PASSWORD: ${{ secrets.CHAOXING_PASSWORD }}
-          CHAOXING_COURSE_LIST: ${{ secrets.CHAOXING_COURSE_LIST }}
-        run: python main.py -u "15055749412" -p "P235442719@yj" -l "265611912"
+          CHAOXING_USERNAME: "15055749412"
+          CHAOXING_PASSWORD: "P235442719@yj"
+          CHAOXING_COURSE_LIST: "265611912"
+        run: python main.py -u "$CHAOXING_USERNAME" -p "$CHAOXING_PASSWORD" -l "$CHAOXING_COURSE_LIST"
+
+
